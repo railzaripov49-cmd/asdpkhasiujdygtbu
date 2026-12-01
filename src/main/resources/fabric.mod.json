@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "sandevistan",
+  "version": "${version}",
+  "name": "Sandevistan",
+  "description": "Cyberpunk-inspired Sandevistan ability.",
+  "authors": [
+    "Railzaripov"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.railzaripov.sandevistan.SandevistanMod"
+    ],
+    "client": [
+      "com.railzaripov.sandevistan.client.SandevistanClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "sandevistan.mixins.json"
+  ]
+}
